@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cahier des normes — Design System</title>
+  <style>
+    :root {
+      /* À remplacer par les couleurs de votre Figma */
+      --bg-page: #0f1115;
+      --bg-card: #171a21;
+      --text-main: #f4f6f8;
+      --text-muted: #9aa3b2;
+      --accent: #4f8cff;
+      --accent-secondary: #10b981;
+      --border: #262b36;
+
+      /* Typographie & espacements */
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 2.5rem 1.25rem 5rem;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    header h1 {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+    }
+
+    section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    section h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: var(--text-main);
+    }
+
+    .grid-colors {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1rem;
+    }
+
+    .swatch {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg-page);
+    }
+
+    .swatch-box {
+      height: 76px;
+    }
+
+    .swatch-info {
+      padding: 0.75rem;
+      font-size: 0.875rem;
+    }
+
+    .swatch-info code {
+      display: block;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    .type-sample {
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 0;
+    }
+
+    .type-sample:last-child {
+      border-bottom: none;
+    }
+
+    .type-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Cahier des normes — Design</h1>
+      <p>Référence extraite du fichier Figma (nœud 35-54) — Version 1.0</p>
+    </header>
+
+    <section id="couleurs">
+      <h2>Palette de couleurs</h2>
+      <div class="grid-colors">
+        <div class="swatch">
+          <div class="swatch-box" style="background: var(--accent);"></div>
+          <div class="swatch-info">
+            <strong>Primaire</strong>
+            <code>#4F8CFF</code>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-box" style="background: var(--accent-secondary);"></div>
+          <div class="swatch-info">
+            <strong>Secondaire</strong>
+            <code>#10B981</code>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-box" style="background: var(--bg-page);"></div>
+          <div class="swatch-info">
+            <strong>Fond principal</strong>
+            <code>#0F1115</code>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-box" style="background: var(--text-main);"></div>
+          <div class="swatch-info">
+            <strong>Texte principal</strong>
+            <code>#F4F6F8</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="typographie">
+      <h2>Typographie</h2>
+      <div class="type-sample">
+        <div class="type-meta">Titre H1 — À adapter selon Figma</div>
+        <div style="font-size: 2rem; font-weight: 700;">Exemple de titre principal</div>
+      </div>
+      <div class="type-sample">
+        <div class="type-meta">Corps de texte — À adapter selon Figma</div>
+        <div style="font-size: 1rem;">Exemple de texte courant lisible et équilibré.</div>
+      </div>
+    </section>
+
+    <section id="regles">
+      <h2>Règles &amp; Bonnes pratiques</h2>
+      <ul>
+        <li>Collez ici les règles spécifiques de votre cahier des normes (marges, tailles de logo, contrastes).</li>
+        <li>Ajoutez vos visuels exportés depuis Figma dans un dossier <code>assets/</code> puis liez-les avec <code>&lt;img src="assets/..." alt="..."&gt;</code>.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
